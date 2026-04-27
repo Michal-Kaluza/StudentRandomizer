@@ -1,0 +1,22 @@
+contentpage {
+    background-color: white;
+}
+
+label {
+    color: black;
+    font-size: 20;
+}
+
+button {
+    background-color: blue;
+    color: white;
+}
+
+entry, editor {
+    background-color: lightgray;
+    color: black;
+}
+
+#DrawButton {
+    background-color: red;
+}
